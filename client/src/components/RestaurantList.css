@@ -1,0 +1,8 @@
+/* src/components/RestaurantList.css */
+.restaurant-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centra las cards horizontalmente */
+  gap: 1rem;
+  padding: 0 2rem;
+}

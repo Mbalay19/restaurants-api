@@ -1,0 +1,60 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 250px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h1 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color:black;
+}
+
+.card .cuisine {
+  margin-bottom: 0.5rem;
+  font-style: italic;
+  color: #555;
+}
+
+.card .rate {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #ffbb00; /* dorado */
+}
+
+.card a {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: white;
+  text-decoration: none;
+}
+
+.reserve-button {
+  display: inline-block;
+  color: white;
+  background: #2798F5;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.reserve-button:hover {
+  background: #feb47b;
+}

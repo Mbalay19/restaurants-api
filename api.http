@@ -1,0 +1,2 @@
+### Recuperar todos los restaurantes
+GET http://localhost:1111/restaurants

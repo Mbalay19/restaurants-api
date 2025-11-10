@@ -1,0 +1,778 @@
+[
+  {
+    "id": "aca0e9db-e19e-4c53-8dee-07afa1103c58",
+    "name": "El Celler de Can Roca",
+    "address": "Can Sunyer, 48, 17007 Girona",
+    "cuisine": "Catalana",
+    "web": "cellercanroca.com",
+    "rate": 9.8
+  },
+  {
+    "id": "fe68b21f-5087-4de2-a2a8-f9005f281da5",
+    "name": "Massana",
+    "address": "Carrer de Bonastruc de Porta, 10, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "restaurantmassana.com",
+    "rate": 9.5
+  },
+  {
+    "id": "f683c834-15d1-45cb-a262-fee93007b611",
+    "name": "Casa Marieta",
+    "address": "Plaça de la Independència, 5-6, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "casamarieta.net",
+    "rate": 9
+  },
+  {
+    "id": "f08969f1-f17e-4277-a657-d63e1443af24",
+    "name": "Terram",
+    "address": "Carrer de Santa Llúcia, 2, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "terramrestaurant.cat",
+    "rate": 9.2
+  },
+  {
+    "id": "7fea9196-24a2-4283-97c0-15fbef30e105",
+    "name": "SiNoFos",
+    "address": "Carrer del Cort-Reial, 13, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "sinofos.com",
+    "rate": 8.9
+  },
+  {
+    "id": "ed688c5b-78ba-4f9f-af07-b01f0a5e2165",
+    "name": "BionBo",
+    "address": "Carrer de les Ballesteries, 23, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "restaurantbionbo.com",
+    "rate": 9.1
+  },
+  {
+    "id": "5d54c56f-452a-4f7f-b422-457a88a3f630",
+    "name": "Can Roca",
+    "address": "Carrer de Taialà, 40, 17007 Girona",
+    "cuisine": "Catalana",
+    "web": "canrocarestaurant.com",
+    "rate": 8.7
+  },
+  {
+    "id": "16060683-d69d-43aa-bdb9-e7fbe874ac2e",
+    "name": "Casa Urreta",
+    "address": "Plaça del Vi, 7, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "casaurreta.com",
+    "rate": 8.8
+  },
+  {
+    "id": "2dd6e657-9834-476c-8210-8628f3242ae6",
+    "name": "LaFerla",
+    "address": "Carrer de la Cort Reial, 20, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "laferla.cat",
+    "rate": 8.6
+  },
+  {
+    "id": "de491394-7d56-42e1-a21a-daa33ac1e7f6",
+    "name": "La Carmanyola",
+    "address": "Carrer de la Cort Reial, 9, 17004 Girona",
+    "cuisine": "Vegetariana",
+    "web": "lacarmanyola.cat",
+    "rate": 8.5
+  },
+  {
+    "id": "d9419bdb-4e38-497e-87dc-10f99c4c8277",
+    "name": "Restaurante Maguey",
+    "address": "Carrer de Santa Clara, 38, 17001 Girona",
+    "cuisine": "Internacional",
+    "web": "maguey-girona.com",
+    "rate": 8.7
+  },
+  {
+    "id": "531e4410-ab0b-4e95-9acc-df4897f6dd0b",
+    "name": "Casa Flora",
+    "address": "Carrer de la Força, 13, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "casafloragirona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "bfe95a89-37cf-4e6f-b589-9b248022fd1b",
+    "name": "Bartali Pizza Co",
+    "address": "Carrer Jaume I, 17, 17001 Girona",
+    "cuisine": "Italiana",
+    "web": "bartalipizza.com",
+    "rate": 8.3
+  },
+  {
+    "id": "a83add34-894d-4bec-8925-bc275eb610fc",
+    "name": "El Café",
+    "address": "Carrer de la Força, 8, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "elcafegirona.com",
+    "rate": 8.2
+  },
+  {
+    "id": "b267b3bf-e737-4aae-92f1-d31bdcf73add",
+    "name": "Volver",
+    "address": "Carrer Migdia, 2, 17001 Girona",
+    "cuisine": "Internacional",
+    "web": "volverempanadas.com",
+    "rate": 8.4
+  },
+  {
+    "id": "c9572707-028e-4c88-b827-f09c2cef9625",
+    "name": "Amaranta",
+    "address": "Carrer de Joan Maragall, 58, 17002 Girona",
+    "cuisine": "Vegetariana",
+    "web": "amarantagirona.com",
+    "rate": 8.6
+  },
+  {
+    "id": "675e6f4f-9f6b-46ed-b125-262fba5e1b44",
+    "name": "One Sushi Restaurant",
+    "address": "Carrer de Barcelona, 47, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "onesushi.es",
+    "rate": 8.5
+  },
+  {
+    "id": "e8d471aa-4a12-468d-ab9c-da5627377db4",
+    "name": "München",
+    "address": "Passeig de Josep Canalejas, 6, 17001 Girona",
+    "cuisine": "Internacional",
+    "web": "munchen-girona.com",
+    "rate": 8.3
+  },
+  {
+    "id": "6a8150a9-fdce-4e35-8403-ea70a9bfbd60",
+    "name": "Sushi He V Girona",
+    "address": "Carrer Gran Via de Jaume I, 52, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "sushihev.com",
+    "rate": 8.7
+  },
+  {
+    "id": "bd144458-dd01-4327-8cc3-9b880741f217",
+    "name": "King Dim Sum",
+    "address": "Carrer de Santa Clara, 28, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "kingdimsum.es",
+    "rate": 8.4
+  },
+  {
+    "id": "98a43670-367d-49e7-bb51-851f73459a7a",
+    "name": "Punt Criollo",
+    "address": "Carrer del Carme, 12, 17001 Girona",
+    "cuisine": "Internacional",
+    "web": "puntcriollo.com",
+    "rate": 8.2
+  },
+  {
+    "id": "0bf15de9-be4b-4fd6-9220-79f9f1af3aec",
+    "name": "Tokyo Teppanyaki",
+    "address": "Carrer de Barcelona, 35, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "tokyoteppanyaki.es",
+    "rate": 8.6
+  },
+  {
+    "id": "df6e7fc3-58b0-448b-89b8-db1ded2b0956",
+    "name": "Pizzeria Marghe Girona",
+    "address": "Carrer del Carme, 8, 17001 Girona",
+    "cuisine": "Italiana",
+    "web": "marghe.es",
+    "rate": 8.3
+  },
+  {
+    "id": "e1a6a881-6557-488d-a23a-1acd279de2f3",
+    "name": "Buffala Pizza",
+    "address": "Carrer de la Rutlla, 5, 17002 Girona",
+    "cuisine": "Italiana",
+    "web": "buffalapizza.com",
+    "rate": 8.2
+  },
+  {
+    "id": "e88ed4ed-0316-4267-aecd-2fa6ce6f5526",
+    "name": "Pizzeria L'ora Della Pizza",
+    "address": "Carrer del Nord, 11, 17001 Girona",
+    "cuisine": "Italiana",
+    "web": "loradellapizza.es",
+    "rate": 8.4
+  },
+  {
+    "id": "9228d2d1-6d01-4250-8a71-8764b455dbd2",
+    "name": "Ocre Bar",
+    "address": "Carrer de la Cort Reial, 5, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "ocrebar.com",
+    "rate": 8.5
+  },
+  {
+    "id": "4019c9d0-b2d5-470f-ba52-a566847f4bda",
+    "name": "Lola Cafè",
+    "address": "Carrer dels Alemanys, 20, 17004 Girona",
+    "cuisine": "Cafetería",
+    "web": "lolacafe.cat",
+    "rate": 8.3
+  },
+  {
+    "id": "5ecf9815-72fb-4587-a18d-a57223b1f31e",
+    "name": "Tomàquet Bar Restaurant",
+    "address": "Carrer de la Força, 20, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "tomaquet.com",
+    "rate": 8.6
+  },
+  {
+    "id": "2065f05c-d5c0-4bd6-8ee7-64700bd8c351",
+    "name": "Brots De Vi",
+    "address": "Carrer de Ballesteries, 16, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "brotsdeví.com",
+    "rate": 8.7
+  },
+  {
+    "id": "74aeffa9-38cb-4c19-9543-08355fca6539",
+    "name": "La Garrina Natural Wine",
+    "address": "Carrer de Sant Lluc, 7, 17001 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "lagarrina.com",
+    "rate": 8.8
+  },
+  {
+    "id": "26fe5eec-ac77-43a5-a509-852346fe9ba0",
+    "name": "La Malabarista Vermuteria",
+    "address": "Carrer de la Força, 25, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "lamalabarista.cat",
+    "rate": 8.4
+  },
+  {
+    "id": "3254019f-aa46-42a5-a06d-d18d5d09d0e9",
+    "name": "Pastisseria Tornés",
+    "address": "Rambla de la Llibertat, 4, 17004 Girona",
+    "cuisine": "Cafetería",
+    "web": "pastisseriatornes.com",
+    "rate": 8.5
+  },
+  {
+    "id": "a9687e5f-6ef0-4819-aacb-f16c33ddec97",
+    "name": "Zanpanzar",
+    "address": "Carrer de la Rutlla, 8, 17002 Girona",
+    "cuisine": "Tapas",
+    "web": "zanpanzar.es",
+    "rate": 8.2
+  },
+  {
+    "id": "1e9aac6a-b052-437f-91d4-427f15533c64",
+    "name": "Bar Restaurante La Terra",
+    "address": "Carrer del Carme, 15, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "laterra-girona.com",
+    "rate": 8.3
+  },
+  {
+    "id": "1b5517bf-7afb-4c31-8043-6af49fd285fd",
+    "name": "Tot Brasa",
+    "address": "Carrer de l'Argenteria, 8, 17004 Girona",
+    "cuisine": "Carnes",
+    "web": "totbrasa.cat",
+    "rate": 8.6
+  },
+  {
+    "id": "e50c134d-b25d-4834-8ab7-edff1af66352",
+    "name": "UMAI",
+    "address": "Carrer del Nord, 15, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "umai-girona.com",
+    "rate": 8.7
+  },
+  {
+    "id": "853ab9bd-3486-45d0-a86f-87f45a3ab014",
+    "name": "La Tabarra",
+    "address": "Carrer de la Força, 30, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "latabarra.cat",
+    "rate": 8.5
+  },
+  {
+    "id": "51c99941-057b-4204-8664-ce7095ca0cde",
+    "name": "Bar Vegà B-12",
+    "address": "Carrer de Barcelona, 20, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "barvega.com",
+    "rate": 8.1
+  },
+  {
+    "id": "ad34462c-15fb-4c5a-ad3b-7602122fcee5",
+    "name": "McKiernans",
+    "address": "Carrer del Carme, 3, 17001 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "mckiernans.es",
+    "rate": 8.2
+  },
+  {
+    "id": "eb059422-5477-45c2-ba9b-e2864a261408",
+    "name": "Bar Núria",
+    "address": "Carrer de la Rutlla, 12, 17002 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "barnuria.com",
+    "rate": 7.9
+  },
+  {
+    "id": "82cbe5d0-4f34-4213-b459-7945460558e9",
+    "name": "Vermutería Lola",
+    "address": "Carrer dels Alemanys, 15, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "vermuterialola.cat",
+    "rate": 8.3
+  },
+  {
+    "id": "be2e0446-ad0a-468b-9a15-b4c9c7072e17",
+    "name": "La Pedra",
+    "address": "Carrer de la Cort Reial, 18, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "lapedra-girona.com",
+    "rate": 8.2
+  },
+  {
+    "id": "22a2ffc9-46ec-4b95-9bf5-e897178e88db",
+    "name": "Indigo Restaurant & Lounge",
+    "address": "Carrer de l'Argenteria, 12, 17004 Girona",
+    "cuisine": "Internacional",
+    "web": "indigo-girona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "459c1909-2557-45ce-86c6-712673ad0f4c",
+    "name": "Porcus",
+    "address": "Plaça de la Catedral, 8, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "porcus.cat",
+    "rate": 8.5
+  },
+  {
+    "id": "51fdf314-829e-4fb5-b113-d95f642de7dd",
+    "name": "Forn De Pa Plis Plas",
+    "address": "Carrer de la Creu, 12, 17001 Girona",
+    "cuisine": "Cafetería",
+    "web": "plisplas.com",
+    "rate": 8.3
+  },
+  {
+    "id": "ab4e8d6f-5520-4734-b4aa-c40d20f2d59b",
+    "name": "Kiubo Burger",
+    "address": "Carrer de Figuerola, 8, 17002 Girona",
+    "cuisine": "Internacional",
+    "web": "kiuboburger.com",
+    "rate": 8.1
+  },
+  {
+    "id": "e13ed51b-5be8-4878-a535-9ca600c25c12",
+    "name": "Cua De Gall",
+    "address": "Carrer del Carme, 7, 17001 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "cuadegall.cat",
+    "rate": 8.2
+  },
+  {
+    "id": "67c87f9e-c587-4d57-aea5-752f574857ab",
+    "name": "Casino",
+    "address": "Rambla de la Llibertat, 1, 17004 Girona",
+    "cuisine": "Cafetería",
+    "web": "casino-girona.com",
+    "rate": 8
+  },
+  {
+    "id": "72adcb62-823b-4e63-b1d3-d0714c71d22c",
+    "name": "La Piadina",
+    "address": "Carrer del Carme, 20, 17001 Girona",
+    "cuisine": "Italiana",
+    "web": "lapiadina.es",
+    "rate": 8.2
+  },
+  {
+    "id": "ee83b53e-40a4-486e-8b8e-e4a49b03e6d9",
+    "name": "Xurreria El Remei",
+    "address": "Carrer de la Barca, 10, 17004 Girona",
+    "cuisine": "Cafetería",
+    "web": "xurreriaelremei.com",
+    "rate": 8.4
+  },
+  {
+    "id": "4b1cefed-7bc0-4be9-b1c7-eb589752fbd5",
+    "name": "Local & Bar Platea",
+    "address": "Carrer de Barcelona, 25, 17001 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "platea-girona.com",
+    "rate": 8.1
+  },
+  {
+    "id": "2ce7f46b-4df4-4425-aad7-11ec6ee35e6e",
+    "name": "El Gavatx",
+    "address": "Carrer de la Força, 12, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "elgatavx.cat",
+    "rate": 8.3
+  },
+  {
+    "id": "45669c67-9ae2-4f3d-a6cb-187b5a53024a",
+    "name": "La Bistronòmica",
+    "address": "Carrer de Pedret, 120, 17007 Girona",
+    "cuisine": "Catalana",
+    "web": "labistronomica.cat",
+    "rate": 8.7
+  },
+  {
+    "id": "7f139fa2-9a70-4141-8776-ce7a3becd86c",
+    "name": "Divinum",
+    "address": "Carrer dels Alemanys, 8, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "divinum.cat",
+    "rate": 8.6
+  },
+  {
+    "id": "0b75aa48-8ec6-4680-a616-6d64cd2242c9",
+    "name": "El Jardinet del Call",
+    "address": "Carrer de Sant Llorenç, 9, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "jardinetdelcall.com",
+    "rate": 8.5
+  },
+  {
+    "id": "4b1686e7-9271-4c7b-b3d7-ded017ae3fa7",
+    "name": "Cafè Le Bistrot",
+    "address": "Pujada de Sant Domènec, 4, 17004 Girona",
+    "cuisine": "Cafetería",
+    "web": "lebistrot-girona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "a24eb639-609c-4a09-a1b8-31f0698c82d6",
+    "name": "Restaurant Cal Ros",
+    "address": "Carrer del Cort-Reial, 9, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "restaurantcalros.com",
+    "rate": 8.6
+  },
+  {
+    "id": "cd089f3e-46f7-49af-a81a-4c5420c63a87",
+    "name": "L'Arcada",
+    "address": "Plaça de la Catedral, 3, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "restaurantarcada.com",
+    "rate": 8.5
+  },
+  {
+    "id": "d1e0d53e-d101-4c56-aebe-0893b9c545cf",
+    "name": "Federal Cafè",
+    "address": "Carrer de Joan Maragall, 20, 17002 Girona",
+    "cuisine": "Cafetería",
+    "web": "federalcafe.es",
+    "rate": 8.3
+  },
+  {
+    "id": "79b3f28a-b0df-42de-933f-fe13d9e4c53e",
+    "name": "La Fabrica",
+    "address": "Carrer de la Sèquia, 15, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "lafabrica-girona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "fa6bd24b-ce49-4c34-b367-c530e0406f22",
+    "name": "Txalaka",
+    "address": "Carrer del Carme, 18, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "txalaka.cat",
+    "rate": 8.5
+  },
+  {
+    "id": "91c16b6b-97c1-436f-a0f4-751345e5ca71",
+    "name": "La Mirona",
+    "address": "Carrer de la Cort Reial, 15, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "lamirona.cat",
+    "rate": 8.3
+  },
+  {
+    "id": "6b843766-d6f1-4e07-af7c-0f20ef5f3104",
+    "name": "Blanc",
+    "address": "Carrer de Bellmirall, 8, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "restaurant-blanc.com",
+    "rate": 8.7
+  },
+  {
+    "id": "06b97f59-7452-4698-b08f-23c7c3eb0a18",
+    "name": "La Penyora",
+    "address": "Carrer del Nou, 11, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "lapenyora.cat",
+    "rate": 8.2
+  },
+  {
+    "id": "73463ec2-d029-4edd-aede-5548a0a7b208",
+    "name": "Mimolet",
+    "address": "Pujada de Sant Feliu, 7, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "mimolet.cat",
+    "rate": 8.8
+  },
+  {
+    "id": "00084931-ff2a-44a5-86d0-9c4267e840ae",
+    "name": "El Cau del Pescador",
+    "address": "Carrer de Sant Nicolau, 7, 17001 Girona",
+    "cuisine": "Mediterránea",
+    "web": "caudelpescador.com",
+    "rate": 8.6
+  },
+  {
+    "id": "a40335ed-2147-4b00-b261-88de90899df6",
+    "name": "Konig",
+    "address": "Carrer de l'Argenteria, 4, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "konig-girona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "94459ecb-2a23-4480-aea4-9c2e2759f689",
+    "name": "Les Magnòlies",
+    "address": "Carrer de Santa Clara, 42, 17001 Girona",
+    "cuisine": "Mediterránea",
+    "web": "lesmagnolies.com",
+    "rate": 8.5
+  },
+  {
+    "id": "49da22ed-021c-4448-9529-7b9d810bf4e4",
+    "name": "La Vedella Blava",
+    "address": "Carrer de la Força, 16, 17004 Girona",
+    "cuisine": "Carnes",
+    "web": "lavedellablava.com",
+    "rate": 8.7
+  },
+  {
+    "id": "d1bf83d8-f8c2-430c-8178-de75b886e706",
+    "name": "El Celleret",
+    "address": "Carrer de les Ballesteries, 30, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "elcelleret.cat",
+    "rate": 8.4
+  },
+  {
+    "id": "2773cc99-0897-4744-9bf1-7685d77e81e4",
+    "name": "Albereda",
+    "address": "Carrer de l'Albereda, 7, 17001 Girona",
+    "cuisine": "Catalana",
+    "web": "albereda-girona.com",
+    "rate": 8.6
+  },
+  {
+    "id": "9e838be8-d316-4b55-bb83-0d9759b126d7",
+    "name": "Casa Palau",
+    "address": "Carrer de Pedret, 93, 17007 Girona",
+    "cuisine": "Catalana",
+    "web": "casapalau.cat",
+    "rate": 8.3
+  },
+  {
+    "id": "69f03a59-4e2e-4ef2-9344-30eeebcaae1f",
+    "name": "El Pati Verd",
+    "address": "Carrer dels Calderers, 10, 17004 Girona",
+    "cuisine": "Vegetariana",
+    "web": "elpativerd.com",
+    "rate": 8.5
+  },
+  {
+    "id": "61fdf411-979f-4972-87b8-7877a82dbc1d",
+    "name": "Somiatruites",
+    "address": "Carrer de Santa Clara, 50, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "somiatruites.cat",
+    "rate": 8.2
+  },
+  {
+    "id": "fcf2e76d-c52d-4cd4-a45f-eae291610724",
+    "name": "Lateral Girona",
+    "address": "Carrer de la Rutlla, 3, 17002 Girona",
+    "cuisine": "Tapas",
+    "web": "lateral.com",
+    "rate": 8.3
+  },
+  {
+    "id": "85a9bc1f-6cf9-46a4-9eb5-aa5de876bdff",
+    "name": "L'Aliança 1919",
+    "address": "Carrer de la Rutlla, 6, 17002 Girona",
+    "cuisine": "Tapas",
+    "web": "alianca1919.cat",
+    "rate": 8.1
+  },
+  {
+    "id": "b7a080e0-78ba-4d60-9d09-7aed85c86b01",
+    "name": "Ca l'Enric a la Ciutat",
+    "address": "Carrer de la Força, 6, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "calenric.cat",
+    "rate": 8.8
+  },
+  {
+    "id": "1500b2be-018a-4e85-8d72-17675299c3b8",
+    "name": "Restaurant Occi",
+    "address": "Carrer de Bellmirall, 4, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "restaurantocci.com",
+    "rate": 8.6
+  },
+  {
+    "id": "c7d50c35-95e3-4257-bdbf-753e47bea7cb",
+    "name": "La Fonda Xesc",
+    "address": "Carrer de la Barca, 13, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "fondaxesc.com",
+    "rate": 8.4
+  },
+  {
+    "id": "670bbca3-67d3-4df5-a79d-d225b35eaa61",
+    "name": "Llevataps",
+    "address": "Carrer de Santa Clara, 33, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "llevataps.cat",
+    "rate": 8.5
+  },
+  {
+    "id": "9281ea9c-3479-4288-907a-821fc45b6a53",
+    "name": "El Tast de Joan",
+    "address": "Carrer de Ciutadans, 10, 17004 Girona",
+    "cuisine": "Mediterránea",
+    "web": "eltastdejoan.com",
+    "rate": 8.3
+  },
+  {
+    "id": "e80ddfe5-57b9-4247-91ef-ac8073419eb2",
+    "name": "La Banyeta",
+    "address": "Plaça de Sant Domènec, 4, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "labanyeta.cat",
+    "rate": 8.2
+  },
+  {
+    "id": "350d11c2-83fe-4594-ac34-a39f0435c2b2",
+    "name": "Nu",
+    "address": "Carrer de l'Argenteria, 6, 17004 Girona",
+    "cuisine": "Asiática",
+    "web": "nu-girona.com",
+    "rate": 8.6
+  },
+  {
+    "id": "9599365b-fd5d-4b7f-a0c2-69c57dfeaca2",
+    "name": "Arpa",
+    "address": "Carrer del Carme, 10, 17001 Girona",
+    "cuisine": "Mediterránea",
+    "web": "arpa-restaurant.com",
+    "rate": 8.5
+  },
+  {
+    "id": "16b1b5c4-1bc6-47d8-944b-89fa2177702c",
+    "name": "Boca",
+    "address": "Carrer de les Ferreries Velles, 11, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "boca-girona.com",
+    "rate": 8.3
+  },
+  {
+    "id": "aab56834-ecf2-42f0-8d1f-3a0e09882203",
+    "name": "La Torradeta",
+    "address": "Carrer de la Creu, 6, 17001 Girona",
+    "cuisine": "Cafetería",
+    "web": "latorradeta.cat",
+    "rate": 8.1
+  },
+  {
+    "id": "2696f933-cec3-4644-a8e9-8bb373184fde",
+    "name": "La Taverna del Bisbe",
+    "address": "Carrer de la Força, 27, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "tavernadelbisbe.com",
+    "rate": 8.4
+  },
+  {
+    "id": "e945b749-3933-47fd-90d5-1db855b7e738",
+    "name": "L'Alquimista",
+    "address": "Carrer de Sant Feliu, 5, 17001 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "alquimista-girona.com",
+    "rate": 8.7
+  },
+  {
+    "id": "8351a908-be38-4091-b8f0-2f3cb8a34ce2",
+    "name": "El Rincón de Melio",
+    "address": "Carrer del Carme, 25, 17001 Girona",
+    "cuisine": "Tapas",
+    "web": "rincondemelió.com",
+    "rate": 8.2
+  },
+  {
+    "id": "9a76be53-bacd-4b55-b2e7-7816a5260352",
+    "name": "Sandunga",
+    "address": "Carrer de Santa Clara, 45, 17001 Girona",
+    "cuisine": "Internacional",
+    "web": "sandunga-girona.com",
+    "rate": 8.3
+  },
+  {
+    "id": "22d315de-9809-49d4-b5ee-af4f7b3732ca",
+    "name": "Restaurant Massana 2",
+    "address": "Carrer de Santa Eugènia, 21, 17006 Girona",
+    "cuisine": "Catalana",
+    "web": "massana2.com",
+    "rate": 8.5
+  },
+  {
+    "id": "16cce776-ea7e-4288-800b-aef1d04a9588",
+    "name": "La Sala del Cel",
+    "address": "Carrer dels Calderers, 3, 17004 Girona",
+    "cuisine": "Bar de vinos",
+    "web": "saladelcel.cat",
+    "rate": 8.6
+  },
+  {
+    "id": "747bf40a-79a6-41c5-b2f0-c76f01b3b3c2",
+    "name": "El Woki",
+    "address": "Carrer del Nord, 8, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "elwoki.es",
+    "rate": 8
+  },
+  {
+    "id": "13c3b92d-6017-451e-b623-b7396e9d510d",
+    "name": "Umami Gastro-Bar",
+    "address": "Carrer de Barcelona, 32, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "umami-girona.com",
+    "rate": 8.4
+  },
+  {
+    "id": "823d376a-f918-4c52-8b59-3588b2e23eac",
+    "name": "La Bona Taula",
+    "address": "Carrer de la Força, 18, 17004 Girona",
+    "cuisine": "Catalana",
+    "web": "labonataula.cat",
+    "rate": 8.2
+  },
+  {
+    "id": "baa562d7-a79c-44de-8995-1abe4c51b30d",
+    "name": "Sushi Koi",
+    "address": "Gran Via de Jaume I, 45, 17001 Girona",
+    "cuisine": "Asiática",
+    "web": "sushikoi.es",
+    "rate": 8.3
+  },
+  {
+    "id": "59aee1cc-9208-41a4-8bd7-faf005bdac6b",
+    "name": "Bar del Teatre",
+    "address": "Plaça del Teatre, 1, 17004 Girona",
+    "cuisine": "Tapas",
+    "web": "bardelteatre.cat",
+    "rate": 8.1
+  }
+]
