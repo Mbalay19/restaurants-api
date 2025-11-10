@@ -1,7 +1,5 @@
-/* src/components/Hero.css */
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&display=swap');
 
-/* src/components/Hero.css */
 .hero {
   font-family: 'Ubuntu Mono', monospace;
   display: flex;
@@ -11,7 +9,7 @@
   text-align: center;
   color: white;
   padding: 4rem 2rem;
-  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  background: linear-gradient(135deg, #004ab1, #4a87dc);
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
   border-radius: 1rem;
   margin: 2rem auto;
